@@ -1,0 +1,8 @@
+{
+  "version": "5.0.0",
+  "channel": "stable",
+  "release_date": "2026-12-29",
+  "notes": "إضافة VIP، ربط الأذون بكشف الحساب، تقارير شهرية، عروض أسعار PDF، مساعد AI",
+  "download_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/releases/LaserHome_v5.0.0.exe",
+  "sha256": ""
+}
